@@ -1,0 +1,110 @@
+
+   <!DOCTYPE html>
+   <html lang="en">
+   <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dropdown Menu</title>
+    <style>
+      *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        background-color: black;
+      }
+     
+ul, li {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+
+.main-navigation {
+  background-color: #cb2929;  
+}
+
+.main-menu {
+  display: flex;           
+  align-items: center;
+}
+
+.main-menu > li {
+  position: relative;       
+}
+
+.main-menu > li > a {
+  padding: 1em;
+  background-color: #ff4500;
+  color: #fff;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.main-menu > li > a:hover {
+  background-color: #e63e00;
+}
+.submenu {
+  position: absolute; 
+  left: 0;
+  background-color: #ff4500;
+  display: none;       
+  min-width: 180px;    
+}
+
+
+.has-submenu:hover > .submenu {
+  display: block;
+}
+
+.submenu li a {
+  display: block;
+  background-color: #ff4500;
+  padding: 0.75em 1em;
+  color: #fff;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+.submenu li a:hover {
+  background-color: #1e1a1a;
+}
+.submenu li.has-submenu {
+  position: relative;
+}
+.submenu li.has-submenu:hover > .submenu {
+  top: 0;
+  left: 100%; 
+}
+    </style>
+   </head>
+   <body>
+    <nav class="main-navigation">
+      <ul class="main-menu">
+        <li><a href="#">Home</a></li>
+        
+        <li class="has-submenu">
+          <a href="#">WordPress</a>
+          <ul class="submenu">
+            <li><a href="#">Themes</a></li>
+            <li><a href="#">Plugins</a></li>
+            
+            <li class="has-submenu">
+              <a href="#">Tutorials</a>
+              <ul class="submenu">
+                <li><a href="#">Stuff</a></li>
+                <li><a href="#">Things</a></li>
+                <li><a href="#">Other Stuff</a></li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+        
+        <li><a href="#">Graphic Design</a></li>
+        <li><a href="#">Inspiration</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">About</a></li>
+      </ul>
+    </nav>
+   </body>
+   </html>
+  
